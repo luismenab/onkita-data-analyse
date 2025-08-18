@@ -1,0 +1,40 @@
+# Byte-compiled / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# IDE / Editor specific files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw??
+
+# Files
+*.csv
+# *.png
+notebooks/*.ipynb:Zone.Identifier
+notebooks/*.png:Zone.Identifier
+notebooks/.ipynb_checkpoints/*
+
+datasets/*.ipynb:Zone.Identifier
+datasets/*.csv:Zone.Identifier
+datasets/*.csv
+
+output/*.png
+output/*.html
+output/*.csv
