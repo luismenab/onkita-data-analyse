@@ -1,22 +1,30 @@
-# onkita-data-analyse
+# Coverage and Performance Analysis of a Private LoRaWAN Network Deployed in Urban Areas
+
+**Manuscript ID:** IEEE LATAM Submission ID: 9788 
+
+**Authors:**  
+- Luís Pereira  
+- Lahis Almeida  
+- Luca Quiriconi  
+- Sérgio Abreu 
+- André Printes
+- Israel Torné  
+
+**Affiliations:**
+
+ - Institute of Technological Development  - INDT
+ - Brazil
+---
+
 
 This repository is responsable for request and analyse data collected through outdoor testbeds of Onkitá project.
 
 <table align="center"><tr><td align="center" width="9999">
 <img src="utils/lorawan_route_map_example.png" alt="LoRaWAN route map." align="center" width=400 />
-<img src="utils/lorawan_route_heatmap_example.png" alt="LoRaWAN route HEAT map."  align="center" width=340 /> 
+<img src="utils/lorawan_route_heatmap_example.png" alt="LoRaWAN route HEAT map."  align="center" width=400 /> 
 </td></tr></table>
 
-## Repository organization
-```
-.
-├── datasets
-├── notebooks
-├── output
-├── utils
-├── README.md
-└── requirements.txt
-```
+
 ## Repository setup
 
 Follow the steps below to setup your python environemnt.
